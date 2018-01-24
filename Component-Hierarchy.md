@@ -6,7 +6,7 @@
   * Session Form Container
     * Session Form
 
-### User Page ( /@me )
+### User/PM Page ( /@me/pmId )
 ![userpage](https://i.imgur.com/JpeYVuK.png)
 * App
   * ServerContainer
