@@ -1,6 +1,6 @@
 Component Hierarchy
 
-# Home Page
+### Home Page
 
 * App
   * NavBar
