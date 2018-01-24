@@ -1,7 +1,6 @@
 Welcome to the discuss wiki!
 
-* MVP List
-* Database Schema
+[* MVP List](https://github.com/swangs/discuss/wiki/MVP-List)* Database Schema
 * Routes
 * Sample State
 * Component Hierarchy
