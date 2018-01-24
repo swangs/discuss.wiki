@@ -4,7 +4,7 @@
 ![login](https://i.imgur.com/HZIaETS.jpg)
 * App
   * Session Form Container
-  * Session Form
+    * Session Form
 
 ### User Page ( /@me )
 ![userpage](https://i.imgur.com/JpeYVuK.png)
