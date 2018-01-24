@@ -9,21 +9,27 @@
 ### User/PM Page ( /@me/pmId )
 ![userpage](https://i.imgur.com/JpeYVuK.png)
 * App
-  * ServerContainer
+  * ServersContainer
     * Servers
   * PMListContainer
+    * SearchUser Form
     * PMs
   * PMContainer
+    * Nav
     * PM View
     * PM Input Form
 
 ### Server/Channel Page ( /servId/chanId )
 ![serverpage](https://i.imgur.com/ejXeWUI.png)
 * App 
-  * ServerContainer 
+  * ServersContainer 
     * Servers
-  * ChannelContainer
+  * ChannelsContainer
+    * CurrentChannel
     * Chanels
   * ChatContainer
+    * Nav
     * Chat View
     * Chat Input Form
+  * UsersContainer
+    * CurrentUsers
