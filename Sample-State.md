@@ -1,4 +1,4 @@
-`
+```ruby
 {
   entities: {
     users: {
@@ -82,4 +82,4 @@
     img_url: "somewebsite.com/image/123"
   }
 }
-`
+```
