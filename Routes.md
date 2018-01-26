@@ -13,7 +13,7 @@ Create new server and channel are done without routes on the real app, may or ma
 
 ## Users
 * `POST /api/users` - create new user
-* `GET /api/:sevrerId/users- fetches list of all users in a server
+* `GET /api/:sevrerId/users` - fetches list of all users in a server
 
 ## Servers
 * `GET /api/servers` - fetches all servers
