@@ -10,26 +10,32 @@
 ![userpage](https://i.imgur.com/JpeYVuK.png)
 * App
   * ServersContainer
+    * @me button
     * Servers
-  * PMListContainer
+    * Server form button
+  * DMListContainer
     * SearchUser Form
-    * PMs
-  * PMContainer
+    * DM index
+    * logout button
+  * DMContainer
     * Nav
-    * PM View
-    * PM Input Form
+    * Channel view
+    * Message input form
 
 ### Server/Channel Page ( /serverId/channelId )
 ![serverpage](https://i.imgur.com/ejXeWUI.png)
 * App 
   * ServersContainer 
+    * @me button
     * Servers
-  * ChannelsContainer
-    * CurrentChannel
-    * Chanels
-  * ChatContainer
+    * Server form button
+  * ServerContainer
+    * Server Info button
+    * Channels index
+    * logout button
+  * ChannelContainer
     * Nav
-    * Chat View
-    * Chat Input Form
-  * UsersContainer
-    * CurrentUsers
+    * Channel view
+    * Message input Form
+  * Server's user index
+
