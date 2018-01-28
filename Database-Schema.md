@@ -10,3 +10,8 @@
 | updated_at      | datetime | not null                  |
 * image_url optional, add as bonus
 
+## Servers
+
+## Channels
+
+## Messages
