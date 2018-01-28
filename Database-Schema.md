@@ -14,7 +14,7 @@
 | column          | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| name            | string    | not null, indexed              |
+| name            | string    | not null, indexed, unique      |
 | owner_id        | integer   | not null, indexed, foreign key |
 | direct_messsage | boolean   | not null                       |
 | created_at      | datetime  | not null                       |
