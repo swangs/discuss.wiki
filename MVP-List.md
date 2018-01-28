@@ -11,5 +11,6 @@
 
 
 # Bonus
+* Friends list
 * Image/Video linking in chat
 * Voice chat
