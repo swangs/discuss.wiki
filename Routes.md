@@ -4,7 +4,7 @@
 * `/login`
 * `/register`
 * `/channels/@me` - user home page
-* `/channels/@me/:DMId` - DM with other user
+* `/channels/@me/:channelId` - DM with other user
 * `/channels/:serverId/:channelId` - specific server/channel
 
 Create new server and channel are done without routes on the real app, may or may not have them in mine
