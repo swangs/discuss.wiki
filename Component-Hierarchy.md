@@ -6,7 +6,7 @@
   * Session Form Container
     * Session Form
 
-### User/PM Page ( /@me/pmId )
+### User/PM Page ( /@me/channelId )
 ![userpage](https://i.imgur.com/JpeYVuK.png)
 * App
   * ServersContainer
@@ -19,7 +19,7 @@
     * PM View
     * PM Input Form
 
-### Server/Channel Page ( /servId/chanId )
+### Server/Channel Page ( /serverId/channelId )
 ![serverpage](https://i.imgur.com/ejXeWUI.png)
 * App 
   * ServersContainer 
