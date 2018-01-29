@@ -5,4 +5,4 @@
 ![](https://i.imgur.com/048hGQy.jpg)
 
 # Channel Page
-![](https://i.imgur.com/vrbaAHs.jpg)
+![](https://i.imgur.com/0B4q8EQ.jpg)
