@@ -1,5 +1,5 @@
 
-## MVP Checklist Format
+# MVP Checklist
 
 1. New account creation, login, and guest/demo login
 2. A production README 
@@ -10,7 +10,7 @@
 7. Direct Message - Users can chat directly with other users.
 
 
-# Bonus
+## Bonus
 * Friends list
 * Image/Video linking in chat
 * Voice chat
