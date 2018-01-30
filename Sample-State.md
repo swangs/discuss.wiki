@@ -22,17 +22,20 @@
       1: {
         id: 1,
         name: "App Academy",
+        direct_message: false,
         channels: [1, 2, 3]
       },
       2: {
         id: 2,
         name: "bananas",
+        direct_message: false,
         channels: [4, 5, 6]
       }, 
       3: {
         id: 3, 
-        name: "whoooosh"
-        channels: [7, 8, 9]
+        name: "1-2"
+        direct_message: true,
+        channels: [7]
       }
     }, 
     channels: {
@@ -71,10 +74,11 @@
     }
   },
   ui: {
-    loading: true/false,
+    loading: false,
   },
   errors: {
-    login: ["Incorrect username/password"],
+    session: ["Incorrect username/password"],
+    server: [Server name cannot be blank"],
   },
   session: {
     id: 1,
