@@ -28,4 +28,4 @@ Create new server and channel are done without routes on the real app, may or ma
 ## Posts
 * `GET /api/:channelId/posts` - fetches all posts in a channel
 * `POST /api/posts` - creates post
-* `DELETE /api/posts/postId` - deletes post
+* `DELETE /api/posts/:postId` - deletes post
