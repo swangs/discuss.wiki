@@ -81,9 +81,11 @@
     server: [Server name cannot be blank"],
   },
   session: {
-    id: 1,
-    username: demo,
-    img_url: "somewebsite.com/image/123"
+    currentUser: {
+      id: 1,
+      username: demo,
+      img_url: "somewebsite.com/image/123"
+    }
   }
 }
 ```
